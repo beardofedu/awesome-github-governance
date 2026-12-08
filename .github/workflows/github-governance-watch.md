@@ -106,6 +106,14 @@ guide content to detect changes. Distinguish GHEC, public GitHub.com and the
 specific supported GHES release; verify availability, SKU, role, and preview
 caveats before stating what is enforced.
 
+The changelog RSS feed contains only recent entries and is not sufficient to
+establish a full window by itself. Start at `https://github.blog/changelog/`
+and follow its older-page pagination until entries older than the window start
+are reached, reviewing all entries within the window. A short feed or a large
+bootstrap window is not a reason to stop early. If a page cannot be retrieved
+or coverage cannot be confirmed, leave the changelog watermark unchanged and
+report the missing window.
+
 Prefer native `web-fetch`; when it errors, is truncated, or omits essential data,
 try GitHub tools for official GitHub-hosted material or a standalone curl request
 to the official HTTPS URL:
@@ -118,6 +126,9 @@ On a confirmed rate limit honor a reasonable
 `Retry-After` once (up to 60 s); otherwise report incomplete. On an explicit
 permission denial, stop normal work immediately and use `report_incomplete`;
 do not route around the denial or use `noop`.
+For other incomplete sources, continue reviewing the remaining sources and
+calendar before reporting the result; do not abandon the review solely because
+one source needs pagination or the overall task looks extensive.
 
 ## 2. Maintain the live-event calendar
 
