@@ -116,7 +116,7 @@ jobs:
 
       - name: Check compiled workflow is current
         run: |
-          gh aw compile github-governance-watch --no-check-update --action-mode action --action-tag 862164f9ffbcce2e24e5397da938e3b19f839dce
+          gh aw compile github-governance-watch --no-check-update --action-mode action --action-tag 367d4dc4e89caf85422092845006e4a4a660d926
           git diff --exit-code -- .github/workflows/github-governance-watch.lock.yml .github/aw/actions-lock.json
 
   validate-calendar:
