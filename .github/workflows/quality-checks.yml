@@ -110,7 +110,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up gh-aw
-        uses: github/gh-aw-actions/setup-cli@4bcc7135c236032df66ab735a059a9e6f0c23ac2 # v1.5.2
+        uses: github/gh-aw-actions/setup-cli@29b01478ccbdb65ea27177feaa565e847ff2c698 # v1.5.6
         with:
           version: v1.2.2
 
